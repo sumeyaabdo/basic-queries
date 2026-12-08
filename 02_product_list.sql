@@ -1,0 +1,1 @@
+SELECT ProductId, ProductName, UnitPrice  FROM Products
